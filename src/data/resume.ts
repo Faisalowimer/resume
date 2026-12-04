@@ -62,7 +62,7 @@ export const resumeData: ResumeData = {
         {
             title: "Product Manager",
             company: "Adaptive Investment Solutions",
-            companyUrl: "https://adaptive-investments.com/app/home",
+            companyUrl: "https://adaptive-investments.com/",
             location: "New York, NY",
             jobSummary: "Owned product at an early-stage fintech, taking its investment platform from 0 to 1 and scaling to $170M AUM. Led discovery, pilot onboarding, GTM, and investor materials through pre-seed fundraising.",
             date: "Jun 2020 – May 2024",
