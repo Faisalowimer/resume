@@ -36,7 +36,7 @@ export const resumeData: ResumeData = {
             company: "Goodie AI",
             companyUrl: "https://www.higoodie.com/",
             location: "New York, NY",
-            jobSummary: "Lead product and a 12-engineer team building an AI search intelligence and optimization platform used by SteelSeries and global beauty and fashion brands.",
+            jobSummary: "Lead product and a 12-engineer team building an AI search intelligence and optimization platform used by global brands.",
             date: "Feb 2025 – Present",
             description: [
                 "Built and scaled the core AI search intelligence platform from 0 to 1, enabling brands to measure visibility, analyze citations, and understand competitive positioning across leading AI models.",
