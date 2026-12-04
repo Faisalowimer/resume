@@ -2,8 +2,8 @@ import { ProjectsSectionType } from '@/types/resume';
 
 export const ProjectsSection: React.FC<ProjectsSectionType> = ({ summary, items }) => (
     <div>
-        <p className="text-sm mb-2">{summary}</p>
-        <div className="space-y-1">
+        <p className="text-sm mb-2 print:mb-1">{summary}</p>
+        <div className="space-y-1 print:space-y-0">
             {items.map((item, index) => (
                 <div key={index} className="text-sm pl-4 relative before:content-['•'] before:absolute before:left-0">
                     {item.url ? (

@@ -44,6 +44,7 @@ export interface ProjectsSectionType {
 
 export interface ResumeData {
     contact: ContactInfo;
+    summary: string;
     experience: ExperienceType[];
     projects: ProjectsSectionType;
     techStack: string[];

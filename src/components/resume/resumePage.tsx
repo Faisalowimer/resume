@@ -20,8 +20,14 @@ export function ResumePage() {
 
           <CardContent className="mt-1 space-y-4 print:space-y-1 print:text-[10.5pt] px-0">
             <section>
+              <h2 className="text-base font-semibold mb-1 text-primary">Summary</h2>
+              <Separator className="mb-2 print:mb-1 print:border-t-[1.5px] print:border-black" />
+              <p className="text-sm">{resumeData.summary}</p>
+            </section>
+
+            <section>
               <h2 className="text-base font-semibold mb-1 text-primary">Experience</h2>
-              <Separator className="mb-2 print:border-t-[1.5px] print:border-black" />
+              <Separator className="mb-2 print:mb-1 print:border-t-[1.5px] print:border-black" />
 
               <div className="space-y-4 print:space-y-3">
                 {resumeData.experience.map((exp, index) => (
@@ -31,17 +37,14 @@ export function ResumePage() {
             </section>
 
             <section>
-              <h2 className="text-base font-semibold mb-1">Projects</h2>
-              <Separator className="mb-2 print:border-t-[1.5px] print:border-black" />
+              <h2 className="text-base font-semibold mb-1">Selected Builds</h2>
+              <Separator className="mb-2 print:mb-1 print:border-t-[1.5px] print:border-black" />
               <ProjectsSection {...resumeData.projects} />
-              <div className="text-sm pl-4 relative before:content-['•'] before:absolute before:left-0 mt-1">
-                <span className="font-semibold">Stack:</span>{' '}{resumeData.techStack.join(', ')}
-              </div>
             </section>
 
             <section>
               <h2 className="text-base font-semibold mb-1">Education</h2>
-              <Separator className="mb-2 print:border-t-[1.5px] print:border-black" />
+              <Separator className="mb-2 print:mb-1 print:border-t-[1.5px] print:border-black" />
 
               <div className="space-y-1 print:space-y-1">
                 {resumeData.education.map((edu, index) => (
