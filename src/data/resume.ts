@@ -64,12 +64,9 @@ export const resumeData: ResumeData = {
             company: "Adaptive Investment Solutions",
             companyUrl: "https://adaptive-investments.com/app/home",
             location: "New York, NY",
-            jobSummary: "Owned product at an early-stage fintech, taking its investment platform from 0 to 1 and scaling from its first users to $170M AUM.",
+            jobSummary: "Owned product at an early-stage fintech, taking its investment platform from 0 to 1 and scaling to $170M AUM. Led discovery, pilot onboarding, GTM, and investor materials through pre-seed fundraising.",
             date: "Jun 2020 – May 2024",
-            description: [
-                "Led end-to-end product discovery, customer interviews, roadmap prioritization, pilot onboarding, and iterative releases to validate early product-market fit.",
-                "Owned go-to-market strategy, investor materials, and business operations, contributing to the company's pre-seed fundraising and early growth.",
-            ]
+            description: []
         },
         // {
         //     title: "Business Development Manager",
