@@ -38,7 +38,7 @@ export const ExperienceItem: React.FC<ExperienceType> = ({
         <p className="text-sm">
             {jobSummary}
         </p>
-        <ul className="mt-2 space-y-2 print:mt-0.5 print:space-y-0.5">
+        <ul className="mt-2 space-y-2 print:mt-0.5 print:space-y-0">
             {description?.map((item, index) => (
                 <li key={index} className="text-sm pl-4 relative before:content-['•'] before:absolute before:left-0">
                     {item}
