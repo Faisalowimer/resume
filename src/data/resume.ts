@@ -16,7 +16,7 @@ function calculateDonationAmount(): string {
 
     // Round to nearest thousand and format
     const roundedThousands = Math.ceil(amount / 1000);
-    return `+$${roundedThousands}k`;
+    return `$${roundedThousands}K+`;
 }
 
 export const resumeData: ResumeData = {
@@ -29,23 +29,23 @@ export const resumeData: ResumeData = {
         githubUrl: "https://github.com/Faisalowimer",
         personalWebsiteUrl: "https://owimer.co"
     },
+    summary: "Product leader and hands-on engineer with 6+ years of experience building and scaling technology products across AI and fintech. Currently lead product and engineering at Goodie AI, helping drive 30x ARR growth and shipping AI-native products weekly. Previously helped scale an investment platform from its first users to $170M AUM. Operate across product strategy, engineering, and commercialization, taking ambiguous problems from discovery to production.",
     experience: [
         {
-            title: "Lead Product Manager",
+            title: "Product Manager (Product & Engineering Lead)",
             company: "Goodie AI",
             companyUrl: "https://www.higoodie.com/",
-            location: "Manhattan, NY",
-            jobSummary: "Building the future of AI search: own product with a team of 12 engineers, shipping weekly to help brands like Unilever, Uniqlo, and SteelSeries win in AI answers.",
+            location: "New York, NY",
+            jobSummary: "Lead product and a 12-engineer team building an AI search intelligence and optimization platform used by global brands.",
             date: "Feb 2025 – Present",
             description: [
-                "Scaled ARR +30x by owning every launch from customer discovery to release",
-                "Rebuilt how the team ships using Claude Code agents for specs, prototypes, and engineering",
-                "Moved Goodie from monitoring to action with 2.0: full redesign, Goodie Agent, MCP, Brand Command, and Attribution",
-                "Expanded into AI shopping and social citations, taking Agentic Commerce and Social Optimization from 0 to 1",
-                "Unlocked six-figure deals by leading SOC 2 Type 1 & 2 and SSO rollouts",
+                "Built and scaled the core AI search intelligence platform from 0 to 1, enabling brands to measure visibility, analyze citations, and understand competitive positioning across leading AI models.",
+                "Helped drive 30x ARR growth by owning the product lifecycle, from customer discovery and roadmap prioritization to launch, adoption, and iteration.",
+                "Expanded the product into emerging markets through Agentic Commerce and Social Optimization, addressing opportunities in AI-powered shopping and social citations.",
+                "Led the launch of Goodie 2.0, evolving the platform from analytics to AI-driven action through Goodie Agent, Brand Command, Attribution, MCP integrations, and a complete application redesign.",
+                "Modernized the application architecture and introduced agentic engineering workflows using Claude Code, doubling engineering delivery velocity, enabling parallel execution across product squads, and establishing a weekly release cadence.",
+                "Unlocked six-figure enterprise deals alongside Sales by leading and completing SOC 2 Type I and Type II compliance and delivering enterprise capabilities, including SSO.",
             ]
-
-
         },
         // {
         //     title: "Software Engineer",
@@ -62,14 +62,11 @@ export const resumeData: ResumeData = {
         {
             title: "Product Manager",
             company: "Adaptive Investment Solutions",
-            companyUrl: "https://adaptive-investments.com/app/home",
-            location: "Manhattan, NY",
-            jobSummary: "Owned product at a seed-stage fintech, taking it from first users to $170M AUM and $1.75M raised in seed funding.",
+            companyUrl: "https://adaptive-investments.com/",
+            location: "New York, NY",
+            jobSummary: "Owned product at an early-stage fintech, taking its investment platform from 0 to 1 and scaling to $170M AUM. Led discovery, pilot onboarding, GTM, and investor materials through pre-seed fundraising.",
             date: "Jun 2020 – May 2024",
-            description: [
-                "Ran end-to-end product discovery including user interviews, roadmap prioritization, and pilot onboarding, validating early product-market fit",
-                "Owned investor materials, GTM strategy, and internal ops throughout the seed round",
-            ]
+            description: []
         },
         // {
         //     title: "Business Development Manager",
@@ -86,21 +83,16 @@ export const resumeData: ResumeData = {
         // }
     ],
     projects: {
-        summary: "Building a personal development system with Claude Code, AI agents, MCP tooling, and CLI tools to manage and ship projects through agentic workflows and AI-native development.",
+        summary: "Independently design, engineer, deploy, and operate products using modern full-stack technologies and AI agents.",
         items: [
-            {
-                name: "faisal-infra",
-                description: "Shared infrastructure repo with reusable CI/CD workflows, coding conventions, and Claude Code skills across all active projects",
-            },
             {
                 name: "Ihsan",
                 url: "https://www.ihsan.tech",
-                description: `Full-stack community platform (Next.js, Stripe, Clerk) connecting Muslim communities with mosques, processing ${calculateDonationAmount()} in donations`,
+                description: `Built and launched a B2B donation and community management platform for mosques, processing ${calculateDonationAmount()} in donations to date. Built with Next.js, TypeScript, Stripe, and Clerk.`,
             },
             {
-                name: "owimer.co",
-                url: "https://owimer.co",
-                description: "Personal website built with a Windows 95/98 aesthetic, with a roadmap including games, a terminal, and agentic features",
+                name: "faisal-infra",
+                description: "Built shared developer infrastructure, including reusable CI/CD workflows, engineering conventions, Claude Code skills, and agentic development tooling across personal projects.",
             },
         ]
     },
@@ -109,22 +101,22 @@ export const resumeData: ResumeData = {
     ],
     education: [
         {
-            degrees: [{ name: "Full Stack Development Bootcamp", date: "Dec 2024" }],
+            degrees: [{ name: "Full-Stack Development Bootcamp", date: "Dec 2024" }],
             school: "Fractal Tech",
             location: "Brooklyn, NY",
         },
         {
             degrees: [
-                { name: "Master of Science in Finance", date: "Mar 2020", honors: "Dean's List" },
-                { name: "Master of Science in International Business", date: "Aug 2019" },
+                { name: "M.S. Finance", date: "2020", honors: "Dean's List" },
+                { name: "M.S. International Business", date: "2019" },
             ],
             school: "Hult International Business School",
             location: "Boston, MA",
         },
         {
-            degrees: [{ name: "Bachelor of Science in Business Administration, Finance Major", date: "Jan 2016", honors: "Dean's List" }],
+            degrees: [{ name: "B.S. Business Administration, Finance", date: "2016", honors: "Dean's List" }],
             school: "Alfaisal University",
             location: "Riyadh, Saudi Arabia",
         }
     ]
-}; 
+};
